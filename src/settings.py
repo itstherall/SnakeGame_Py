@@ -1,3 +1,8 @@
+#Estados do jogo
+MENU = "menu"
+PLAYING = "playing"
+GAME_OVER = "game_over"
+
 # Dimensões da janela
 LARGURA = 1200
 ALTURA = 800
